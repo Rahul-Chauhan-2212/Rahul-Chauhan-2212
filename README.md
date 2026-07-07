@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi 👋 I'm Rahul Chauhan
 
-<!--
-**Rahul-Chauhan-2212/Rahul-Chauhan-2212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer at Publicis Sapient
 
-Here are some ideas to get you started:
+## GitHub Stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Stats](https://github-readme-stats.vercel.app/api?username=Rahul-Chauhan-2212&show_icons=true&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=Rahul-Chauhan-2212&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul-Chauhan-2212&layout=compact&theme=tokyonight)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rahul-Chauhan-2212&theme=tokyo-night)
+
+![Trophy](https://github-profile-trophy.vercel.app/?username=Rahul-Chauhan-2212&theme=onedark)
