@@ -44,11 +44,11 @@
 
 # 📊 GitHub Analytics
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul-Chauhan-2212&theme=github-dark-blue"/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahul-Chauhan-2212&theme=github_dark)
 
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul-Chauhan-2212&theme=github-dark"/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahul-Chauhan-2212&theme=github_dark)
 
-> **Note:** The `github-readme-stats` card has been omitted because the public service is currently failing with GitHub API rate limits.
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahul-Chauhan-2212&theme=github_dark)
 
 ---
 
